@@ -56,8 +56,11 @@ password : admin
 
 
 ntpq -c lpeer
+
 ntpd -q [IP address of your server]
+
 ntpdate [IP address of your server]
+
 sudo /etc/init.d/ntp restart
 
 host `hostname` xyz
@@ -69,14 +72,15 @@ hostname --fqdn
 If you do use /etc/hosts, ensure that you are listing them in the appropriate order.
 
 ipaddress dnsaddress hostname
+
+
 192.168.2.1 bp101.cloudage.com.co  master1
+
 192.168.2.2 bl102.cloudage.com.co  master2
 
 mkfs.ext4 -m 5 /dev/sda1
+
 tune2fs -m 5 /dev/sda1
-
-
-
 
 
 
