@@ -38,6 +38,23 @@ password : admin
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ntpq -c lpeer
 ntpd -q [IP address of your server]
 ntpdate [IP address of your server]
