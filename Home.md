@@ -52,8 +52,9 @@ password : admin
 
 
 
-
-
+ /sys/kernel/mm/transparent_hugepage/defrag
+/etc/sysctl.conf
+kernel/mm/transparent_hugepage/enabled = never
 
 ntpq -c lpeer
 
